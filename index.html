@@ -123,10 +123,10 @@
     background:var(--bg);
     border-bottom:1px solid var(--line);
     margin:0 -24px 0; padding:14px 24px;
-    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    display:flex; align-items:center; justify-content:flex-start; gap:12px;
   }
   .brand{font-family:'IBM Plex Mono',monospace; font-size:0.82rem; letter-spacing:0.03em; color:var(--ink-soft); white-space:nowrap;}
-  nav.top-nav{display:flex; align-items:center; gap:18px; overflow-x:auto; scrollbar-width:none;}
+  nav.top-nav{display:flex; align-items:center; gap:18px; overflow-x:auto; scrollbar-width:none; flex:1 1 auto; min-width:0;}
   nav.top-nav::-webkit-scrollbar{display:none;}
   nav.top-nav a{
     font-size:0.82rem; color:var(--ink-soft); text-decoration:none; white-space:nowrap;
@@ -301,6 +301,7 @@
 
   <header class="top">
     <span class="brand">YAMAMOTO / K.</span>
+    <button id="lang-toggle" type="button">EN</button>
     <nav class="top-nav">
       <a href="#research" data-en="Research">研究</a>
       <a href="#education" data-en="Education">経歴</a>
@@ -310,7 +311,6 @@
       <a href="#talks" data-en="Presentations">学会発表</a>
       <a href="#skills" data-en="Skills">スキル</a>
       <a href="#contact" data-en="Contact">連絡先</a>
-      <button id="lang-toggle" type="button">EN</button>
     </nav>
   </header>
 
@@ -427,6 +427,13 @@
         <span class="award-name">
           <span data-en="Excellent Presentation Branch Director's Award (20th Young Researchers' Symposium)">優秀発表支部長賞(第20回若手シンポジウム)</span><br>
           <span class="tl-sub" data-en="The Society of Materials Science, Japan — Kansai Branch">公益社団法人日本材料学会関西支部</span>
+        </span>
+      </li>
+      <li>
+        <span class="award-date">2025.03</span>
+        <span class="award-name">
+          <span data-en="Graduated first in the class (valedictorian), Master's Program">修士課程 首席卒業</span><br>
+          <span class="tl-sub" data-en="Graduate School of Life and Medical Sciences, Doshisha University">同志社大学大学院 生命医科学研究科</span>
         </span>
       </li>
       <li>
