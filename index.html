@@ -187,6 +187,14 @@
     margin:24px 0 0; padding:4px 0 4px 20px; border-left:2px solid var(--accent);
   }
   .motivation p{color:var(--ink-soft); font-size:0.95rem; font-style:italic;}
+  .pillars-title{font-size:1.05rem; font-weight:600; margin:36px 0 14px;}
+  .pillars{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .pillar{background:var(--bg-raised); border:1px solid var(--line); border-radius:12px; padding:18px 20px; box-shadow:var(--shadow);}
+  .pillar-tag{font-family:'IBM Plex Mono',monospace; font-size:0.68rem; letter-spacing:0.06em; color:var(--accent-ink); background:var(--accent-soft); border-radius:100px; padding:3px 10px; display:inline-block;}
+  .pillar h4{font-size:1rem; font-weight:600; margin:10px 0 6px;}
+  .pillar p{font-size:0.9rem; margin:0 0 10px;}
+  .pillar-meta{font-size:0.8rem; color:var(--ink-faint); margin-top:4px;}
+  @media (max-width:640px){ .pillars{grid-template-columns:1fr;} }
   .study-card{
     margin-top:24px; background:var(--bg-raised); border:1px solid var(--line);
     border-radius:12px; padding:22px 24px; box-shadow:var(--shadow);
@@ -348,6 +356,38 @@
 
     <div class="motivation">
       <p data-en="I first encountered regenerative medicine as a middle-school student, when a disorder in my inner ear caused my ossicles to erode and my hearing to decline. A reconstructive surgery that used a piece of my own ear cartilage as a substitute for the ossicles restored my hearing dramatically — an experience that became the starting point for my ambition to deliver functional regenerative therapies.">中学生の時、内耳の疾患により耳小骨が溶解し聴覚機能が低下する経験をしました。自身の耳介軟骨を耳小骨の代替として移植する再建手術によって聴覚が劇的に回復したことが、機能再生医療を志す原点です。</p>
+    </div>
+
+    <h3 class="pillars-title" data-en="Four research projects built on the cell fabric">セルファブリックを軸にした4つの研究プロジェクト</h3>
+    <div class="pillars">
+        <div class="pillar">
+          <span class="pillar-tag">CARTILAGE</span>
+          <h4 data-en="Cartilage Regeneration">軟骨再生</h4>
+          <p data-en="Primary porcine chondrocytes are encapsulated in alginate gel fibers and woven into cell fabrics. Varying the fiber diameter (about 83–175 µm) selectively controlled how much glycosaminoglycan (GAG) the tissue retained, without changing GAG production per cell, which points to a diffusion-distance mechanism. The fabrics are also being molded into three-dimensional cartilage shapes.">初代ブタ軟骨細胞をアルギン酸ゲルファイバーに包埋し、セルファブリックとして構築している。ファイバー径(約83〜175 µm)を変えると、細胞あたりのGAG産生量は変わらず、組織内のGAG保持だけが選択的に制御され、拡散距離による機構が示唆された。さらに、三次元的な軟骨形状への成形にも取り組んでいる。</p>
+          <div class="pillar-meta" data-en="Awards: Biofrontier Lecture Meeting Young Investigator Award (2023); Young Investigator Award, Fellow (2024)">受賞:バイオフロンティア講演会 若手優秀講演表彰(2023)、若手優秀講演フェロー賞(2024)</div>
+          <div class="pillar-meta" data-en="Output: manuscript in preparation; proceedings papers (2023–2025)">成果:論文準備中、講演論文集(2023〜2025)</div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-tag">SKELETAL MUSCLE</span>
+          <h4 data-en="Skeletal Muscle">骨格筋</h4>
+          <p data-en="A bias-structured cell fabric is built from core–shell alginate fibers: C2C12 myoblasts are embedded in a thin alginate shell around an alginate core, so the fiber geometry guides cell orientation. Thinning the shell promoted cell proliferation and elongation along the fiber axis, toward anisotropic engineered skeletal muscle.">アルギン酸コアの周囲に、C2C12筋芽細胞を含む薄いアルギン酸シェルを配したコアシェルファイバーで、バイアス構造セルファブリックを構築している。ファイバーの構造で細胞の向きを導く設計で、シェルを薄くすると、細胞の増殖とファイバー軸方向への伸長が促進された。異方性をもつ培養骨格筋を目指している。</p>
+          <div class="pillar-meta" data-en="Funding: JSPS Research Fellowship (DC1)">資金:日本学術振興会 特別研究員(DC1)</div>
+          <div class="pillar-meta" data-en="Presented: TERMIS-AP 2026 (oral); JSME Annual Congress 2026">発表:TERMIS-AP 2026(口頭)、日本機械学会年次大会 2026</div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-tag">DRUG EVALUATION MPS</span>
+          <h4 data-en="Drug Evaluation MPS">創薬MPS</h4>
+          <p data-en="A three-dimensional cartilage model for osteoarthritis drug evaluation, built from chondrocyte-laden alginate fibers. The thin fibers allow cytokines and drugs to reach cells quickly and uniformly, which is expected to make disease induction and drug-response testing faster and more reproducible than in conventional alginate beads.">変形性関節症の薬剤評価に向けた、軟骨細胞包埋アルギン酸ファイバーによる三次元軟骨モデル。細い径のファイバーでは、サイトカインや薬剤が細胞に速く均一に届くため、従来のアルギン酸ビーズより、病態の誘導と薬剤応答の評価を速く、再現性高く行えると期待している。</p>
+          <div class="pillar-meta" data-en="Award: Excellent Presentation Branch Director's Award, JSMS Kansai Branch (2025)">受賞:日本材料学会関西支部 優秀発表支部長賞(2025)</div>
+          <div class="pillar-meta" data-en="Presented: Japanese Society for Alternatives to Animal Experiments, 38th Annual Meeting (2025)">発表:日本動物実験代替法学会 第38回大会(2025)</div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-tag">iPSC CARDIAC MUSCLE</span>
+          <h4 data-en="iPSC-Derived Cardiac Muscle">iPS心筋</h4>
+          <p data-en="Cardiac cell fabric made from human iPSC-derived cardiomyocytes in a fiber format, aiming at continuous, synchronized beating through gap junction (Connexin-43) formation. The long-term goal is an implantable cardiac muscle patch with a controllable contraction direction for the treatment of heart failure.">ヒトiPS細胞由来心筋細胞をファイバー形状で構築する心筋セルファブリック。ギャップ結合(コネキシン43)の形成を介した、連続した同期拍動を目指している。収縮方向を制御できる、心不全治療用の移植可能な心筋パッチが、長期的な目標である。</p>
+          <div class="pillar-meta" data-en="Funding: JSPS Research Fellowship (DC1), KAKENHI JP25KJ2199">資金:日本学術振興会 特別研究員(DC1)、科研費 JP25KJ2199</div>
+          <div class="pillar-meta" data-en="Status: in development">状況:開発中</div>
+        </div>
     </div>
 
     <div class="study-card">
